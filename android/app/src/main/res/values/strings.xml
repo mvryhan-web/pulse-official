@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PULSE Official</string>
+    <string name="offline_library_title">PULSE Offline Library</string>
+    <string name="native_settings_title">PULSE Native Settings</string>
+    <string name="native_settings_sub">Background Media3 audio, protected offline cache, and Android system notifications (v2.0.0).</string>
+    <string name="btn_settings">Settings</string>
+    <string name="btn_online">Online</string>
+    <string name="btn_clear_cache">Clear</string>
+    <string name="offline_rights_note">Creator Rights Protected: Tracks stay inside private app storage (zero MP3 export) and auto-sync if an artist removes a release.</string>
+    <string name="offline_empty_hint">No offline tracks saved yet.\n\nWhile playing any song in PULSE Online, tap the Offline button to save it for protected offline listening.</string>
+    <string name="offline_select_track">Select a saved track</string>
+    <string name="cd_prev">Previous track</string>
+    <string name="cd_play_pause">Play or pause</string>
+    <string name="cd_next">Next track</string>
+    <string name="cd_remove">Remove offline track</string>
+    <string name="shortcut_offline_short">Offline Library</string>
+    <string name="shortcut_offline_long">Open PULSE Offline Library</string>
+    <string name="shortcut_charts_short">Weekly Top 100</string>
+    <string name="shortcut_charts_long">Open PULSE Weekly Top 100</string>
+    <string name="shortcut_settings_short">Native Settings</string>
+    <string name="shortcut_settings_long">Open PULSE Native Settings</string>
+</resources>

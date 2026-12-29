@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0A0A0D">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/native_settings_title"
+            android:textColor="#ECEEF2"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="16dp"
+            android:text="@string/native_settings_sub"
+            android:textColor="#9CA3AF"
+            android:textSize="12.5sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            android:background="#141620"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:text="SYSTEM BACKGROUND PLAYER"
+                android:textColor="#00F076"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <Switch
+                android:id="@+id/swBgPlayback"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Continue playing in background &amp; lock screen"
+                android:textColor="#ECEEF2" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            android:background="#141620"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:text="ANDROID SYSTEM NOTIFICATIONS"
+                android:textColor="#00F076"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <Switch
+                android:id="@+id/swNotifAll"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingVertical="6dp"
+                android:text="Enable background notifications"
+                android:textColor="#ECEEF2" />
+
+            <Switch
+                android:id="@+id/swNotifDm"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingVertical="6dp"
+                android:text="Direct messages &amp; replies"
+                android:textColor="#ECEEF2" />
+
+            <Switch
+                android:id="@+id/swNotifCharts"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingVertical="6dp"
+                android:text="Weekly Charts &amp; 1v1 Battles"
+                android:textColor="#ECEEF2" />
+
+            <Switch
+                android:id="@+id/swNotifRewards"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingVertical="6dp"
+                android:text="Weekly Winners &amp; Rewards"
+                android:textColor="#ECEEF2" />
+
+            <Button
+                android:id="@+id/btnTestAndroidNotif"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="#00F076"
+                android:text="Send Test System Notification"
+                android:textColor="#05160C"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:background="#141620"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:text="PROTECTED OFFLINE CACHE"
+                android:textColor="#00F076"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvSettingsCacheStats"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#ECEEF2"
+                android:textSize="13sp" />
+
+            <Button
+                android:id="@+id/btnVerifyOfflineRights"
+                android:layout_width="match_parent"
+                android:layout_height="42dp"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="#1E202B"
+                android:text="Verify Artist Rights Now"
+                android:textColor="#ECEEF2" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnBackSettings"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:backgroundTint="#1E202B"
+            android:text="Back to PULSE"
+            android:textColor="#ECEEF2" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="pulse_offline"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_offline_short"
+        android:shortcutLongLabel="@string/shortcut_offline_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="app.deepsyq.pulse"
+            android:targetClass="app.deepsyq.pulse.MainActivity">
+            <extra android:name="pulse_action" android:value="open_offline" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="pulse_charts"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_charts_short"
+        android:shortcutLongLabel="@string/shortcut_charts_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="app.deepsyq.pulse"
+            android:targetClass="app.deepsyq.pulse.MainActivity">
+            <extra android:name="pulse_target_path" android:value="/playlists" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="pulse_settings"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_settings_short"
+        android:shortcutLongLabel="@string/shortcut_settings_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="app.deepsyq.pulse"
+            android:targetClass="app.deepsyq.pulse.MainActivity">
+            <extra android:name="pulse_action" android:value="open_settings" />
+        </intent>
+    </shortcut>
+</shortcuts>

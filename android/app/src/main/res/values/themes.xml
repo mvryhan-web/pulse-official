@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PulseOfficial" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">#0A0A0D</item>
+        <item name="android:statusBarColor">#0A0A0D</item>
+        <item name="android:navigationBarColor">#0A0A0D</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="colorPrimary">#00F076</item>
+        <item name="colorSecondary">#F59E0B</item>
+    </style>
+</resources>
